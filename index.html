@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Charged Twice on App Store: Four Causes, One Question</title>
+<meta name="description" content="Two charges from the App Store usually are not one subscription billed twice. They are two subscriptions, an unstopped upgrade, a family member's own purchase, or a web purchase running alongside an App Store one. This page sorts them, then shows who can actually refund each.">
+<link rel="canonical" href="https://waiav123.github.io/app-store-charged-twice/">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Charged Twice on App Store: Four Causes, One Question">
+<meta property="og:type" content="article">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Why was I charged twice in one month for the same app?","acceptedAnswer":{"@type":"Answer","text":"In most cases the two charges are not the same subscription billed twice. They are either two separate subscriptions that both renew in the same window, an upgraded plan whose old plan was never cancelled, a family member's own purchase on a shared payment method, or a web subscription running in parallel with an App Store subscription. The receipt names and the order identifiers show which one you have."}},
+{"@type":"Question","name":"Can Apple refund one of the two charges?","acceptedAnswer":{"@type":"Answer","text":"Apple can decide on charges billed by the App Store, through the Report a Problem flow, and its decision is final for that route. Apple cannot refund a charge billed on the developer's own website, because the payment never passed through Apple's billing system. This is why the first question is not how much was charged but which channel issued the receipt."}},
+{"@type":"Question","name":"Does cancelling the subscription remove the duplicate charge?","acceptedAnswer":{"@type":"Answer","text":"No. Cancelling stops the next renewal; it does not reverse a charge that already succeeded. A refund is a separate request with a separate decision. Treating cancellation as a refund request is the most common reason people wait weeks and get nothing."}},
+{"@type":"Question","name":"What if one charge is from the App Store and one from the website?","acceptedAnswer":{"@type":"Answer","text":"Then you hold two subscriptions on two billing systems, and each one has to be cancelled and refunded in its own place. Cancelling in the app does not touch the web subscription, and cancelling on the website does not touch the App Store one. The receipt's seller name is the fastest way to tell them apart."}},
+{"@type":"Question","name":"How long does a duplicate charge refund take?","acceptedAnswer":{"@type":"Answer","text":"Apple publishes no fixed window for the decision, and the money movement afterwards depends on the payment method. The practical sequence is: request, decision, then posting to your statement, which can take an additional billing cycle. Do not treat the absence of a refund after a few days as a denial."}}
+]}
+</script>
+<style>
+:root{--ink:#1a1a1a;--muted:#666;--line:#e3e3e3;--accent:#0f5c4d;--bg:#fbfaf7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header.site{border-bottom:1px solid var(--line);background:#fff}
+header.site .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:700;text-decoration:none;color:var(--ink);letter-spacing:.02em}
+nav a{margin-left:16px;color:var(--muted);text-decoration:none;font-size:14px}
+nav a:hover{color:var(--accent)}
+h1{font-size:1.75rem;line-height:1.35;margin:32px 0 10px}
+h2{font-size:1.2rem;margin:36px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+h3{font-size:1rem;margin:22px 0 8px}
+.meta{color:var(--muted);font-size:13px;margin:0 0 22px}
+.lead{font-size:1.05rem}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;background:#fff}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f3f1eb;font-weight:600}
+code{background:#efeee9;padding:1px 5px;border-radius:3px;font-size:13px}
+ul,ol{padding-left:22px}
+li{margin:6px 0}
+.callout{border-left:3px solid var(--accent);background:#fff;padding:12px 16px;margin:24px 0;font-size:14px}
+footer.site{border-top:1px solid var(--line);margin-top:48px;padding:22px 0;color:var(--muted);font-size:13px;background:#fff}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./">Payment Error Notes</a>
+    <nav>
+      <a href="#causes">Four causes</a>
+      <a href="#channels">Who refunds</a>
+      <a href="#steps">Order of steps</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <h1>Two charges, and they may not belong to the same subscription</h1>
+  <p class="meta">Checked 15 December 2026 · about 1,900 words · 9 minute read</p>
+
+  <p class="lead">Search for a double charge and you find pages about refunds. They mostly answer "can I get my money back" before they answer the question that decides it: are these actually two charges for one subscription, or two subscriptions?</p>
+
+  <p>That distinction matters because the four common causes lead to four different refund paths, and only one of them is a mistake on anyone's part. If you file the wrong kind of request, you will spend weeks getting a correct answer to a question you did not ask.</p>
+
+  <p>Written for the cardholder. No accounts, no cards, no services are sold or brokered here.</p>
+
+  <h2 id="causes">The four causes, and how to tell them apart</h2>
+
+  <p><b>One: two subscriptions that renew in the same window.</b> You tried an app, subscribed, forgot, subscribed again through a different entry point, and now both renew on the same date. The receipts usually show the same product name, which is why this looks like one subscription billed twice. What separates them is the order identifier: two subscriptions produce two independent order IDs.</p>
+
+  <p><b>Two: an upgrade where the old plan was never cancelled.</b> Some apps let you buy the higher tier as a new purchase instead of an in-app upgrade. The old plan keeps renewing until it is cancelled separately. This is the case where the two charges are different amounts, and the smaller one is the one people forget to look for.</p>
+
+  <p><b>Three: a family member's own purchase.</b> With purchase sharing or a shared payment method, a second person in the household can subscribe to the same app on their own Apple Account. The charge lands on the shared card. Two receipts, two different Apple Accounts, same product. This one is invisible if you only check your own purchase history.</p>
+
+  <p><b>Four: a web subscription running alongside the App Store one.</b> You subscribed on the developer's website at some point, then subscribed again inside the app, or the other way round. Two billing systems, two receipts with different seller names, and neither one knows about the other. This is the most expensive version because both keep renewing.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>What you see</th>
+        <th>What it usually is</th>
+        <th>How to confirm in a minute</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Two charges, same amount, same day, same product name</td>
+        <td>Two separate subscriptions, or the same subscription bought twice through different entry points</td>
+        <td>Compare the order IDs on the two receipts. Same ID means a billing error; two IDs means two subscriptions</td>
+      </tr>
+      <tr>
+        <td>Two charges, different amounts, same day</td>
+        <td>An upgrade where the old tier kept renewing</td>
+        <td>Look for the smaller recurring charge in the preceding months; if it has been there all along, the old tier never stopped</td>
+      </tr>
+      <tr>
+        <td>One charge you recognise, one you do not</td>
+        <td>A family member's purchase on the shared payment method</td>
+        <td>Check the purchase history of every Apple Account in the family group, not just yours</td>
+      </tr>
+      <tr>
+        <td>Two receipts with different seller names</td>
+        <td>One App Store subscription and one website subscription</td>
+        <td>The seller name on the receipt tells you which system billed it, and therefore who can refund it</td>
+      </tr>
+      <tr>
+        <td>Same charge appearing twice with identical order ID</td>
+        <td>Rare: a duplicate posting or a hold plus the real charge</td>
+        <td>Wait for the statement to settle; a pending authorisation and a captured charge often look alike for a few days</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2 id="channels">Who can refund what</h2>
+
+  <p>This is the part the search results usually skip. A refund decision belongs to whoever billed the charge, and there is no appeal to the other party. Apple cannot reverse a charge that a developer's own payment processor took, and a developer cannot reverse a charge that Apple took on their behalf.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Where the purchase was made</th>
+        <th>Who decides the refund</th>
+        <th>How to stop the next renewal</th>
+        <th>What you can do</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Inside the app, billed by the App Store</td>
+        <td>Apple, through Report a Problem; its decision is final for that route</td>
+        <td>Subscriptions in Settings, or the App Store account page</td>
+        <td>Request the refund and cancel separately; the two actions do not affect each other</td>
+      </tr>
+      <tr>
+        <td>On the developer's website</td>
+        <td>The developer, under its own refund policy</td>
+        <td>The developer's account page, not the App Store</td>
+        <td>Contact the developer with order ID and date; Apple has no record of this charge</td>
+      </tr>
+      <tr>
+        <td>Through a family member's Apple Account</td>
+        <td>Apple, but the request usually has to come from the account that made the purchase</td>
+        <td>That account's subscriptions page, or turn off purchase sharing</td>
+        <td>Ask the account holder to file the request; you cannot file on their behalf</td>
+      </tr>
+      <tr>
+        <td>Through a third-party reseller or gift card balance</td>
+        <td>Whoever issued the balance, not the app</td>
+        <td>Same page you redeemed on</td>
+        <td>Expect the shortest refund window of the four; balances are often non-refundable by design</td>
+      </tr>
+      <tr>
+        <td>Pending authorisation that never captured</td>
+        <td>Nobody; it expires on its own</td>
+        <td>Nothing to stop</td>
+        <td>Wait for the hold to drop; filing a refund for a charge that never posted creates a second problem</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>The practical rule: read the seller name on the receipt before you file anything. That single line tells you which of the four rows you are in, and three of the four rows lead somewhere other than the App Store refund form.</p>
+
+  <h2 id="steps">The order of steps that actually works</h2>
+
+  <p><b>Step one: get both receipts.</b> Not the bank statement, the receipts. A bank statement shows the merchant descriptor, which is often a company name you do not recognise and which may be shared by several products. The receipt shows the product, the order ID and the seller.</p>
+
+  <p><b>Step two: decide whether you have one subscription or two.</b> Compare order IDs. Different IDs mean two subscriptions, and the task becomes "cancel one and ask for a refund on it" rather than "explain that I was billed twice for one thing". This changes what you write and who you write to.</p>
+
+  <p><b>Step three: cancel first, then request.</b> Cancelling stops the next renewal but does not reverse a charge that already succeeded. Doing them in this order means the duplicate cannot recur while the refund is being decided. Doing them in the other order leaves a window where the same charge can happen again.</p>
+
+  <p><b>Step four: file in the right place, with the right details.</b> For an App Store charge, the request goes through Report a Problem and needs the order ID, the date and the amount. For a website charge, the developer's support needs the same three things plus the email the account is under. Neither route accepts "I was charged twice" without an identifier.</p>
+
+  <p><b>Step five: wait for the statement, not the email.</b> A decision and a posting are two different events. The refund can be approved and still take an additional billing cycle to appear. Checking the bank app every day during that window tells you nothing.</p>
+
+  <div class="callout">
+    <p><b>The one sentence that decides most of these cases:</b> the receipt's seller name, not the product name and not the amount, tells you which company took the money, and only that company can give it back.</p>
+  </div>
+
+  <h2>What does not work, and why people try it anyway</h2>
+
+  <p><b>Cancelling as a refund request.</b> The most common mistake. Cancellation changes the future; the refund concerns the past. They are processed by different systems and neither one triggers the other.</p>
+
+  <p><b>Disputing with the bank first.</b> A chargeback works, but it works by creating a dispute between your bank and the merchant's processor. If the charge was legitimate and the merchant can show a receipt with your account on it, the dispute fails and the subscription may be terminated for cause. Refund first, dispute only when the refund route has actually refused.</p>
+
+  <p><b>Deleting the app.</b> Deleting an app does not cancel a subscription and does not stop a renewal. This is stated plainly in the store's own help pages, and it is still the most common reason a "cancelled" subscription keeps charging.</p>
+
+  <p><b>Asking the developer to refund an App Store charge.</b> They can sometimes grant credit inside their own product, but they cannot reverse a charge Apple took. The request will be forwarded or declined, and days are lost.</p>
+
+  <h2 id="faq">Common questions</h2>
+
+  <p><b>I cancelled and was still charged. Is that a duplicate?</b> Not necessarily. If the charge fell on or just before the renewal date, it may be the last billing cycle before the cancellation took effect. Compare the charge date with the date you cancelled; the store's subscription page shows both.</p>
+
+  <p><b>Can both charges be refunded?</b> If they are two subscriptions and both were unintended, yes in principle, but they are two separate requests with two separate decisions. Filing one request that mentions two order IDs usually gets a single decision applied to the first one.</p>
+
+  <p><b>Does a refund cancel the subscription?</b> No. A refund is a decision about a charge; the subscription continues unless it is cancelled separately.</p>
+
+  <p><b>What if the second charge is a currency conversion?</b> Then it is not a second charge at all. A foreign-currency purchase can appear as one line at the original amount and a second small line for the conversion fee, charged by your card issuer rather than by the merchant. The receipt will show one order, and the merchant has nothing to refund.</p>
+
+  <p><b>Is it worth writing to support at all?</b> For the App Store channel, the self-service flow handles most cases without a conversation. For the website channel, a message with order ID, date, amount and the account email is what moves the case; a message without those four items gets a template reply.</p>
+
+  <h2>Closing</h2>
+
+  <p>Being charged twice on the App Store is almost never a billing mistake. It is two subscriptions, an unstopped upgrade, another person's purchase, or a web subscription still running alongside. Sort which one you have by comparing order IDs and seller names, cancel in the place that owns the subscription, then request the refund in the same place. The amount and the product name tell you nothing about who can give the money back; the seller on the receipt does.</p>
+
+  <nav class="related" aria-label="Related payment notes" style="margin:2.5rem 0 0;padding-top:1.2rem;border-top:1px solid var(--line);font-size:.95rem;">
+    <p style="margin:0 0 .5rem;font-weight:600;">Related payment notes</p>
+    <ul style="margin:0;padding-left:1.2rem;line-height:1.7;">
+      <li><a href="https://waiav123.github.io/subscription-downgraded-to-free/">Subscription downgraded to free: which of the four it is</a></li>
+      <li><a href="https://waiav123.github.io/charged-but-not-activated/">Charged but not activated: where the payment is stuck</a></li>
+      <li><a href="https://waiav123.github.io/chatgpt-renewal-failed/">ChatGPT renewal failed: the four clocks nobody publishes</a></li>
+      <li><a href="https://waiav123.github.io/ai-sub-guide/" lang="zh-CN">中文站：海外 AI 订阅支付问题笔记</a></li>
+    </ul>
+  </nav>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Payment Error Notes · Public documentation only. No accounts, no cards, no services are sold or brokered here.</p>
+  </div>
+</footer>
+
+</body>
+</html>

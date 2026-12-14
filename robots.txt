@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://waiav123.github.io/app-store-charged-twice/sitemap.xml
