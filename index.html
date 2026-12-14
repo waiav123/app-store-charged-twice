@@ -15,7 +15,9 @@
 {"@type":"Question","name":"Can Apple refund one of the two charges?","acceptedAnswer":{"@type":"Answer","text":"Apple can decide on charges billed by the App Store, through the Report a Problem flow, and its decision is final for that route. Apple cannot refund a charge billed on the developer's own website, because the payment never passed through Apple's billing system. This is why the first question is not how much was charged but which channel issued the receipt."}},
 {"@type":"Question","name":"Does cancelling the subscription remove the duplicate charge?","acceptedAnswer":{"@type":"Answer","text":"No. Cancelling stops the next renewal; it does not reverse a charge that already succeeded. A refund is a separate request with a separate decision. Treating cancellation as a refund request is the most common reason people wait weeks and get nothing."}},
 {"@type":"Question","name":"What if one charge is from the App Store and one from the website?","acceptedAnswer":{"@type":"Answer","text":"Then you hold two subscriptions on two billing systems, and each one has to be cancelled and refunded in its own place. Cancelling in the app does not touch the web subscription, and cancelling on the website does not touch the App Store one. The receipt's seller name is the fastest way to tell them apart."}},
-{"@type":"Question","name":"How long does a duplicate charge refund take?","acceptedAnswer":{"@type":"Answer","text":"Apple publishes no fixed window for the decision, and the money movement afterwards depends on the payment method. The practical sequence is: request, decision, then posting to your statement, which can take an additional billing cycle. Do not treat the absence of a refund after a few days as a denial."}}
+{"@type":"Question","name":"How long does a duplicate charge refund take?","acceptedAnswer":{"@type":"Answer","text":"Apple publishes no fixed window for the decision, and the money movement afterwards depends on the payment method. The practical sequence is: request, decision, then posting to your statement, which can take an additional billing cycle. Do not treat the absence of a refund after a few days as a denial."}},
+{"@type":"Question","name":"What does 'billing problem with a previous purchase' mean?","acceptedAnswer":{"@type":"Answer","text":"It means the account has an unpaid balance: Apple could not charge the payment method for an earlier order, and that order is still open. Until the balance is paid, new purchases, free app downloads and subscriptions may all be blocked. Apple's own page lists the fix as changing the payment method or redeeming a gift card to pay the unpaid orders, then retrying the purchase."}},
+{"@type":"Question","name":"Can a gift card be used to pay an overdue subscription balance?","acceptedAnswer":{"@type":"Answer","text":"It depends on the platform, and the two largest platforms answer oppositely. Apple's help page says to redeem a gift card and use the balance to pay unpaid orders. Microsoft's help page says gift cards, subscription cards and account balance cannot be used to pay a past-due subscription. Advice written for one platform is wrong on the other."}}
 ]}
 </script>
 <style>
@@ -189,6 +191,44 @@ footer.site{border-top:1px solid var(--line);margin-top:48px;padding:22px 0;colo
   <p><b>Deleting the app.</b> Deleting an app does not cancel a subscription and does not stop a renewal. This is stated plainly in the store's own help pages, and it is still the most common reason a "cancelled" subscription keeps charging.</p>
 
   <p><b>Asking the developer to refund an App Store charge.</b> They can sometimes grant credit inside their own product, but they cannot reverse a charge Apple took. The request will be forwarded or declined, and days are lost.</p>
+
+  <h2 id="previous-purchase">When the message says "billing problem with a previous purchase"</h2>
+
+  <p>This message looks like a payment-method failure, and most pages explain it that way: your card expired, update it. Apple's own help page describes something different. The message means you have an <b>unpaid balance</b>: Apple could not charge your payment method for an earlier order, and that order is still open. The wording on Apple's page is direct: "If you see a message that says 'billing problem with a previous purchase' or 'verification required,' you have an unpaid balance. Apple couldn't charge your payment method for a previous purchase."</p>
+
+  <p>Until the balance is paid, Apple says you "might be unable to" make new purchases, download even free apps, or use subscriptions. That is the part people miss: the block is not on one app, it sits on the account. And Apple states the fix in the same paragraph: "Change your payment method or redeem a gift card and use the balance to pay for any unpaid orders." In the on-device flow that is <b>Fix Payment Information</b>, then <b>Try Again</b> to retry the purchase.</p>
+
+  <p>So there are two different questions hiding in one message. If the card itself is fine and the charge simply failed once, updating the card and retrying clears it. If the card was declined for a reason that has not changed, retrying will fail the same way, and the account stays blocked until the open order is paid by some other means, including store credit.</p>
+
+  <h3>The same action, two official answers</h3>
+
+  <p>Here is a genuine contradiction between two help centers, quoted from each, that no aggregation page I found states plainly. Both are about the same move: paying an overdue subscription balance with a gift card.</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Platform</th>
+        <th>What the official page says</th>
+        <th>Source</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Apple</td>
+        <td>"Change your payment method or redeem a gift card and use the balance to pay for any unpaid orders."</td>
+        <td>support.apple.com/en-us/118284</td>
+      </tr>
+      <tr>
+        <td>Microsoft</td>
+        <td>"Gift cards, subscription cards, or your Microsoft account balance can't be used to pay for a past-due subscription."</td>
+        <td>support.microsoft.com, Pay for a past-due Microsoft subscription</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>The two statements are not in conflict about facts; they describe two different billing systems with different rules. The practical consequence is that advice written for one platform is wrong on the other, and most "clear your overdue balance" guides do not say which platform they were written for. If you are holding a gift card and an overdue balance, check the platform's own page first: on Apple's side the balance is an accepted way to clear the debt; on Microsoft's side it is explicitly not.</p>
+
+  <p>One more distinction worth keeping straight: an unpaid balance is not the same as a past-due subscription being cancelled. Paying the balance clears the block on new purchases. Whether the subscription itself resumes, and from which date, is a separate question answered on the subscription page of the account that owns it.</p>
 
   <h2 id="faq">Common questions</h2>
 
